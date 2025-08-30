@@ -1,0 +1,12 @@
+{
+    "name": "node-server", 
+    "version": "1.0.0",
+    "main": "server.js",
+    "scripts": {
+        "start": "node --watch server.js"
+    },
+    "keywords": [],
+    "author": "Nagila Silva",
+    "license": "ISC",
+    "description": "Proposta de servidor web do início"
+}
