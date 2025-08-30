@@ -8,5 +8,6 @@
     "keywords": [],
     "author": "Nagila Silva",
     "license": "ISC",
-    "description": "Proposta de servidor web do início"
+    "description": "Proposta de servidor web do início",
+    "type": "module"
 }
